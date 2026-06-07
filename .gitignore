@@ -1,0 +1,30 @@
+# RStudio files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Temporary files
+*.tmp
+*.log
+*.DS_Store
+
+# Shiny / R temp directories
+rsconnect/
+.Rapp.history
+
+# Excel temp files
+~$*.xlsx
+
+# OneDrive sync junk
+*.lnk
+desktop.ini
+Thumbs.db
+
+# Python or reticulate (if ever used)
+__pycache__/
+*.pyc
+
+# Data you don't want to commit
+data/raw_example/*.xlsx
+data/processed_example/*
